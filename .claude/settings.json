@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:8888/)",
+      "Bash(pnpm --version)",
+      "Bash(pnpm install *)",
+      "Bash(pnpm dev *)",
+      "Bash(mysql -u root -p123456 online_blog -e \"DESC blog_category; DESC blog_tag;\")",
+      "Bash(mysql -u root -p123456 online_blog -e ' *)",
+      "Bash(mysql -u root -p123456 online_blog -e \"SELECT * FROM blog_category; SELECT * FROM blog_tag;\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8888/upload/img)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST http://localhost:8888/upload/img)",
+      "Bash(curl -s http://localhost:8888/article/getHotArticle)",
+      "Bash(echo \"test image content\")",
+      "Bash(curl -s -X POST http://localhost:8888/upload/img -F \"file=@/tmp/test_upload.png\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:8888/local/b126b2a2bc484526fd4debc07.png\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST http://localhost:8848/api/upload/img -F \"file=@/tmp/test_upload.png\")"
+    ]
+  }
+}
